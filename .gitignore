@@ -1,0 +1,53 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.py[cod]
+*.swp
+*.swo
+*.egg-info/
+*.egg
+.Python
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# MySQL / Database backups
+*.sql
+*.sqlite3
+
+# Node / Frontend (if in same repo)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel / Build outputs
+.vercel
